@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dharmender Singh Yadav — The World of AI</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor glow -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-logo">DSY</div>
+        <div class="nav-links">
+            <a href="#hero" class="nav-link active" data-section="hero">Home</a>
+            <a href="#about" class="nav-link" data-section="about">About</a>
+            <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+            <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+            <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+            <a href="#education" class="nav-link" data-section="education">Education</a>
+            <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+        </div>
+        <div class="nav-hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#hero" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#education" class="mobile-link">Education</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-content">
+            <div class="glitch-wrapper">
+                <h1 class="glitch" data-text="DHARMENDER">DHARMENDER</h1>
+            </div>
+            <h2 class="hero-subtitle">
+                <span class="typewriter" id="typewriter"></span>
+                <span class="cursor-blink">|</span>
+            </h2>
+            <p class="hero-tagline">Welcome to my universe of Artificial Intelligence</p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <span>Explore My Work</span>
+                    <div class="btn-glow"></div>
+                </a>
+                <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <p>Scroll to explore</p>
+            </div>
+        </div>
+        <!-- Floating neural network nodes -->
+        <div class="neural-nodes" id="neuralNodes"></div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="section-bg-text">ABOUT</div>
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-line"></span>
+                Who Am I
+                <span class="title-line"></span>
+            </h2>
+            <div class="about-grid">
+                <div class="about-card reveal reveal-left">
+                    <div class="about-avatar">
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-inner">
+                            <span class="avatar-text">DSY</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-info reveal reveal-right">
+                    <h3 class="about-name">Dharmender Singh Yadav</h3>
+                    <p class="about-role">AI/ML Engineer | Deep Learning | NLP & LLMs</p>
+                    <p class="about-desc">
+                        Final-year B.Tech student in Artificial Intelligence & Data Science with strong hands-on
+                        experience building end-to-end AI/ML systems — from data preprocessing and model training
+                        to deployment via Flask and REST APIs. Proficient in Python, Deep Learning (CNN/RNN), NLP,
+                        LLM embeddings, and Transformer architectures.
+                    </p>
+                    <p class="about-desc">
+                        Currently interning as a Software Developer, engineering production-grade data pipelines.
+                        Eager to contribute as an AI/ML Engineer and drive real-world impact through intelligent systems.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Projects Built</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="10">0</span>
+                            <span class="stat-label">Technologies</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-target="40">0</span>
+                            <span class="stat-label">% Eval Boost</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="section-bg-text">SKILLS</div>
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-line"></span>
+                Arsenal of Skills
+                <span class="title-line"></span>
+            </h2>
+            <div class="skills-universe">
+                <!-- Skill Orbs -->
+                <div class="skill-category reveal" data-delay="0">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 100 100" class="hex-svg">
+                            <polygon points="50,3 97,25 97,75 50,97 3,75 3,25" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span class="category-emoji">&lt;/&gt;</span>
+                    </div>
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag" data-level="95">Python</span>
+                        <span class="skill-tag" data-level="75">SQL</span>
+                        <span class="skill-tag" data-level="60">JavaScript</span>
+                        <span class="skill-tag" data-level="45">Java</span>
+                    </div>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-width="95"><span>Python — Advanced (OOP, DSA)</span></div>
+                        <div class="skill-bar" data-width="75"><span>SQL</span></div>
+                        <div class="skill-bar" data-width="60"><span>JavaScript</span></div>
+                        <div class="skill-bar" data-width="45"><span>Java (basics)</span></div>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal" data-delay="100">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 100 100" class="hex-svg">
+                            <polygon points="50,3 97,25 97,75 50,97 3,75 3,25" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span class="category-emoji">&#129302;</span>
+                    </div>
+                    <h3>ML / AI</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Supervised Learning</span>
+                        <span class="skill-tag">Unsupervised Learning</span>
+                        <span class="skill-tag">Classification</span>
+                        <span class="skill-tag">Regression</span>
+                        <span class="skill-tag">Ensemble Methods</span>
+                        <span class="skill-tag">Feature Engineering</span>
+                        <span class="skill-tag">EDA</span>
+                        <span class="skill-tag">Hypothesis Testing</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal" data-delay="200">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 100 100" class="hex-svg">
+                            <polygon points="50,3 97,25 97,75 50,97 3,75 3,25" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span class="category-emoji">&#129504;</span>
+                    </div>
+                    <h3>Deep Learning</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">ANN</span>
+                        <span class="skill-tag">CNN</span>
+                        <span class="skill-tag">RNN</span>
+                        <span class="skill-tag">TensorFlow</span>
+                        <span class="skill-tag">Keras</span>
+                        <span class="skill-tag">Scikit-learn</span>
+                        <span class="skill-tag">OpenCV</span>
+                        <span class="skill-tag">MTCNN</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal" data-delay="300">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 100 100" class="hex-svg">
+                            <polygon points="50,3 97,25 97,75 50,97 3,75 3,25" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span class="category-emoji">&#128172;</span>
+                    </div>
+                    <h3>NLP & LLMs</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">NLP Pipelines</span>
+                        <span class="skill-tag">LLM Embeddings</span>
+                        <span class="skill-tag">Transformers</span>
+                        <span class="skill-tag">Text Classification</span>
+                        <span class="skill-tag">NER</span>
+                        <span class="skill-tag">Generative AI</span>
+                    </div>
+                </div>
+
+                <div class="skill-category reveal" data-delay="400">
+                    <div class="category-icon">
+                        <svg viewBox="0 0 100 100" class="hex-svg">
+                            <polygon points="50,3 97,25 97,75 50,97 3,75 3,25" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                        <span class="category-emoji">&#128640;</span>
+                    </div>
+                    <h3>Deployment & Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Flask</span>
+                        <span class="skill-tag">FastAPI</span>
+                        <span class="skill-tag">REST APIs</span>
+                        <span class="skill-tag">Streamlit</span>
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">Git/GitHub</span>
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Postman</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section experience" id="experience">
+        <div class="section-bg-text">WORK</div>
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-line"></span>
+                Experience
+                <span class="title-line"></span>
+            </h2>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item reveal reveal-left">
+                    <div class="timeline-dot">
+                        <div class="dot-pulse"></div>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <h3>Software Developer Intern</h3>
+                            <span class="timeline-company">Logixhunt</span>
+                            <span class="timeline-date">Jan 2026 — Present</span>
+                        </div>
+                        <ul class="timeline-details">
+                            <li>Engineered end-to-end data pipelines using <strong>Java Streams</strong> with robust preprocessing and validation protocols, ensuring high data integrity for downstream ML analysis.</li>
+                            <li>Conducted data validation and unit tests on <strong>RESTful API</strong>-ingested data; maintained technical documentation aligned with Agile standards using Git and GitHub.</li>
+                            <li>Collaborated with cross-functional teams to design scalable backend solutions, optimising data flow and application performance across services.</li>
+                        </ul>
+                        <div class="timeline-tags">
+                            <span>Java Streams</span>
+                            <span>REST API</span>
+                            <span>Git</span>
+                            <span>Agile</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="section-bg-text">PROJECTS</div>
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-line"></span>
+                My Creations
+                <span class="title-line"></span>
+            </h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card reveal" data-delay="0">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <div class="project-icon">
+                                <div class="project-icon-bg"></div>
+                                &#129302;
+                            </div>
+                            <h3>AI Interview System</h3>
+                            <p class="project-brief">NLP-powered resume scoring with LLM embeddings & REST API deployment</p>
+                            <div class="project-tech">
+                                <span>Python</span><span>Flask</span><span>Scikit-learn</span><span>NLP</span><span>LLM</span>
+                            </div>
+                        </div>
+                        <div class="project-back">
+                            <h3>AI Interview System</h3>
+                            <ul>
+                                <li>Flask-based pipeline to extract and process structured resume data using NLP and LLM embeddings</li>
+                                <li>Trained Logistic Regression and Decision Tree classifiers — <strong>~40% evaluation boost</strong></li>
+                                <li>Reduced manual review time by <strong>~55%</strong> through hypothesis-tested fairness validation</li>
+                            </ul>
+                            <a href="https://github.com/dharam9005/ai_interview_v3" target="_blank" class="project-link">
+                                View on GitHub &#8594;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card reveal" data-delay="100">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <div class="project-icon">
+                                <div class="project-icon-bg"></div>
+                                &#128566;
+                            </div>
+                            <h3>Face Emotion Detection</h3>
+                            <p class="project-brief">Multi-class CNN emotion classifier with real-time video prediction</p>
+                            <div class="project-tech">
+                                <span>TensorFlow</span><span>Keras</span><span>OpenCV</span><span>MTCNN</span>
+                            </div>
+                        </div>
+                        <div class="project-back">
+                            <h3>Face Emotion Detection</h3>
+                            <ul>
+                                <li>Multi-class CNN with full pipeline: MTCNN face detection, preprocessing, hyperparameter tuning</li>
+                                <li>Real-time prediction on <strong>live video feed</strong></li>
+                                <li>Evaluated with Accuracy, Precision, Recall, F1-Score, Confusion Matrix & cross-validation</li>
+                            </ul>
+                            <a href="https://github.com/dharam9005/face-emotion-detection" target="_blank" class="project-link">
+                                View on GitHub &#8594;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card reveal" data-delay="200">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <div class="project-icon">
+                                <div class="project-icon-bg"></div>
+                                &#128663;
+                            </div>
+                            <h3>AI Smart Driver Safety</h3>
+                            <p class="project-brief">Real-time fatigue detection with ROC-AUC evaluation pipeline</p>
+                            <div class="project-tech">
+                                <span>Python</span><span>OpenCV</span><span>TensorFlow</span><span>Keras</span>
+                            </div>
+                        </div>
+                        <div class="project-back">
+                            <h3>AI Smart Driver Safety</h3>
+                            <ul>
+                                <li>Feature engineering on real-time video data to detect fatigue indicators</li>
+                                <li>Reduced false alerts by <strong>~25%</strong> with ROC-AUC evaluation</li>
+                                <li>Embedding-based retrieval for auto-generated structured safety reports</li>
+                            </ul>
+                            <a href="https://github.com/dharam9005/AI-Smart-Driver-Safety-System" target="_blank" class="project-link">
+                                View on GitHub &#8594;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card reveal" data-delay="300">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <div class="project-icon">
+                                <div class="project-icon-bg"></div>
+                                &#128488;
+                            </div>
+                            <h3>ODN Chatbot</h3>
+                            <p class="project-brief">Conversational AI with LLM capabilities and NLP pipelines</p>
+                            <div class="project-tech">
+                                <span>Python</span><span>LLM</span><span>NLP</span><span>Flask</span>
+                            </div>
+                        </div>
+                        <div class="project-back">
+                            <h3>ODN Chatbot</h3>
+                            <ul>
+                                <li>Conversational AI chatbot leveraging LLM capabilities</li>
+                                <li>NLP pipelines for natural language understanding</li>
+                                <li>Intelligent response generation system</li>
+                            </ul>
+                            <a href="https://github.com/dharam9005/odn_chatbot" target="_blank" class="project-link">
+                                View on GitHub &#8594;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card reveal" data-delay="400">
+                    <div class="project-card-inner">
+                        <div class="project-front">
+                            <div class="project-icon">
+                                <div class="project-icon-bg"></div>
+                                &#128269;
+                            </div>
+                            <h3>AI FirmFinder</h3>
+                            <p class="project-brief">AI-powered company discovery with ML models & NLP-driven filtering</p>
+                            <div class="project-tech">
+                                <span>Python</span><span>ML</span><span>Data Scraping</span><span>NLP</span>
+                            </div>
+                        </div>
+                        <div class="project-back">
+                            <h3>AI FirmFinder</h3>
+                            <ul>
+                                <li>Discover and rank companies based on intelligent search criteria</li>
+                                <li>ML models for smart matching</li>
+                                <li>NLP-driven filtering for precision results</li>
+                            </ul>
+                            <a href="https://github.com/dharam9005/AI-FirmFinder" target="_blank" class="project-link">
+                                View on GitHub &#8594;
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+        <div class="section-bg-text">EDU</div>
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-line"></span>
+                Education
+                <span class="title-line"></span>
+            </h2>
+            <div class="edu-card reveal">
+                <div class="edu-icon">
+                    <div class="edu-icon-ring"></div>
+                    &#127891;
+                </div>
+                <div class="edu-info">
+                    <h3>B.Tech — Artificial Intelligence & Data Science</h3>
+                    <p class="edu-school">DY Patil University, Pune</p>
+                    <p class="edu-date">Jul 2022 — Jul 2026 (Expected)</p>
+                    <div class="edu-cgpa">
+                        <span class="cgpa-label">CGPA</span>
+                        <div class="cgpa-bar">
+                            <div class="cgpa-fill" data-cgpa="7.5"></div>
+                        </div>
+                        <span class="cgpa-value">7.5 / 10</span>
+                    </div>
+                    <div class="edu-courses">
+                        <h4>Relevant Coursework</h4>
+                        <div class="course-tags">
+                            <span>Machine Learning</span>
+                            <span>Deep Learning</span>
+                            <span>NLP</span>
+                            <span>Computer Vision</span>
+                            <span>Statistical Modeling</span>
+                            <span>Probability & Statistics</span>
+                            <span>DBMS</span>
+                            <span>Software Testing</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strengths Section -->
+    <section class="section strengths" id="strengths">
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-line"></span>
+                Key Strengths
+                <span class="title-line"></span>
+            </h2>
+            <div class="strengths-grid">
+                <div class="strength-card reveal" data-delay="0">
+                    <div class="strength-icon">&#128483;</div>
+                    <h4>Strong Communicator</h4>
+                    <p>Able to simplify complex AI/ML concepts for diverse audiences</p>
+                </div>
+                <div class="strength-card reveal" data-delay="100">
+                    <div class="strength-icon">&#9881;</div>
+                    <h4>End-to-End Builder</h4>
+                    <p>Data ingestion, model training, REST API deployment — the full cycle</p>
+                </div>
+                <div class="strength-card reveal" data-delay="200">
+                    <div class="strength-icon">&#129504;</div>
+                    <h4>LLM & NLP Expert</h4>
+                    <p>Deep knowledge of Transformers, NLP pipelines, and Generative AI</p>
+                </div>
+                <div class="strength-card reveal" data-delay="300">
+                    <div class="strength-icon">&#128188;</div>
+                    <h4>Project Leader</h4>
+                    <p>Independently designed, built, and evaluated multiple real-world ML systems</p>
+                </div>
+                <div class="strength-card reveal" data-delay="400">
+                    <div class="strength-icon">&#128101;</div>
+                    <h4>Team Player</h4>
+                    <p>Comfortable with Agile, Git/GitHub, and cross-functional collaboration</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="section-bg-text">HELLO</div>
+        <div class="container">
+            <h2 class="section-title reveal">
+                <span class="title-line"></span>
+                Let's Connect
+                <span class="title-line"></span>
+            </h2>
+            <div class="contact-grid reveal">
+                <a href="mailto:dharmendersingh9005@gmail.com" class="contact-card">
+                    <div class="contact-icon">&#9993;</div>
+                    <h4>Email</h4>
+                    <p>dharmendersingh9005@gmail.com</p>
+                </a>
+                <a href="tel:+919928869005" class="contact-card">
+                    <div class="contact-icon">&#128222;</div>
+                    <h4>Phone</h4>
+                    <p>+91-9928869005</p>
+                </a>
+                <a href="https://github.com/dharam9005" target="_blank" class="contact-card">
+                    <div class="contact-icon">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                        </svg>
+                    </div>
+                    <h4>GitHub</h4>
+                    <p>dharam9005</p>
+                </a>
+                <div class="contact-card">
+                    <div class="contact-icon">&#128205;</div>
+                    <h4>Location</h4>
+                    <p>Delhi, India</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-particles"></div>
+        <p>&copy; 2026 Dharmender Singh Yadav. Crafted with passion for AI.</p>
+        <div class="footer-links">
+            <a href="https://github.com/dharam9005" target="_blank">GitHub</a>
+            <a href="mailto:dharmendersingh9005@gmail.com">Email</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
